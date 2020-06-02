@@ -1,9 +1,9 @@
 
-#### NOT APPROVED. PLEASE DRAFT BASED ON LF ####
+## NOT APPROVED. PLEASE DRAFT BASED ON LF ####
 
-NOTE: 개인정보 수집하지 않으므로 문구 수정 필요함. 보유는 각 개인 기기내에서 수행시간동안만 있다가 자동 폐기됨.
-NOTE: 회사와 관계없음. 개인 혹은 NPO/NGO로 진행필요.
-NOTE: 
+#### NOTE: 개인정보 수집하지 않으므로 문구 수정 필요함. 보유는 각 개인 기기내에서 수행시간동안만 있다가 자동 폐기됨.
+#### NOTE: 회사와 관계없음. 개인 혹은 NPO/NGO로 진행필요.
+
 
 
 # NNStreamer Application의 개인 정보 처리 방침 #
