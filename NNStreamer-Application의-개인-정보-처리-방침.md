@@ -20,7 +20,7 @@
 
 ~~Camera 기반 Deep Neural Network 등을 목적으로 개인정보를 처리합니다.~~
 
-Camera 기반 Deep Neural Network 등을 목적으로 영상 데이터를 사용하며, 모든 NNStreamer Example App은 개인 정보를 보관하거나 가져오지 않습니다.
+Camera 기반 Deep Neural Network 등을 목적으로 영상 데이터를 각 개인 기기내에서 수행시간동안만 사용하며, 모든 NNStreamer Example App은 개인 정보를 보관하거나 가져오지 않습니다.
 
 #### 2. 개인정보 파일 현황 ####
 ('NNStreamer')가 개인정보 보호법 제32조에 따라 등록․공개하는 개인정보파일의 처리목적은 다음과 같습니다.
